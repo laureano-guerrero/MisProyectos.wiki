@@ -1,0 +1,2 @@
+Bienvenidos a MisProyectos wiki!
+Estos son algunos proyectos básicos he intermedios que he ido desarrollando con el pasar del tiempo, algunos de estos están completos y otros se encuentran en constante actualización. Siéntanse libres de explorar los distintos proyectos he incluso sugerir algún aspecto al respecto de los mismos !
